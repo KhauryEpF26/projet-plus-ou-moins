@@ -15,4 +15,4 @@ while proposition != nombre:
     elif proposition > nombre:
         print("C'est plus petit !")
     else:
-        print("Bravo, vous avez trouvé en ", compteur, "essais !")
+        print("Bravo, vous avez trouvé en", compteur, "essais !")
