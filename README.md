@@ -8,13 +8,13 @@
 
 \## Contexte
 
-Projet effectué dans le cadre de la réalisation du TP\_Guidé\_GitHub de l'UE Culture Numérique 3. 
+Projet effectué dans le cadre de la réalisation du TP\_Guidé\_GitHub de l'UE Culture Numérique 3.
 
 
 
 \## Objectifs
 
-Utiliser Git et GitHub dans le but de suivre le développement d'un jeu en l'occurrence un petit jeu. 
+Utiliser Git et GitHub dans le but de suivre le développement d'un jeu en l'occurrence un petit jeu.
 
 
 
@@ -29,7 +29,7 @@ Utiliser Git et GitHub dans le but de suivre le développement d'un jeu en l'occ
 
 \## Technologies utilisées
 
-* PowerShell
+* PowerShell et Bloc-notes
 * Git et GitHub
 * Python
 
